@@ -4,7 +4,7 @@
   shortname = {NeuS},
   year = {2026},
   editor = {Tabuada, Paulo and Solar-Lezama, Armando and Van den Broeck, Guy and Deshmukh, Jyotirmoy V.},
-  volume = {283},
+  volume = {347},
   start = {2026-06-16},
   end = {2026-06-18},
   address = {University of Southern California, Los Angeles, USA},
@@ -97,7 +97,7 @@
 }
 
 @InProceedings{khandait26,
-  title = {Pareto Adversarial Scenario Search (PASS): Generating Challenging Scenarios for Evaluating Autonomous Systems},
+  title = {{P}areto Adversarial Scenario Search (PASS): Generating Challenging Scenarios for Evaluating Autonomous Systems},
   author = {Khandait, Tanmay and Pedrielli, Giulia and Abbas, Houssam},
   pages = {1--15},
   abstract = {Existing evaluation methods cannot distinguish between unavoidable trade-offs and agents-pecific suboptimality under competing mission and normative objectives. We address this limitation with Pareto Adversarial Scenario Search (PASS), a framework that searches for scenarios where the system under test falls farthest from optimal trade-offs. PASS defines scenario difficulty using the Pareto front induced by an oracle: smaller hypervolumes reflect tighter trade-offs between mission performance and safety. The system under test's loss, defined as its distance from this frontier, measures how far its behavior deviates from optimal trade-offs. Using Bayesian optimization, PASS efficiently searches the scenario space to identify conditions that maximize this loss, focusing testing on the most revealing cases. We validate the approach on a stochastic autonomy testbed, demonstrating how PASS exposes difficult environments and distinct failure modes across control strategies, providing a general and quantitative method for generating critical test scenarios for safety-critical autonomous systems.}
@@ -139,7 +139,7 @@
 }
 
 @InProceedings{mattas26,
-  title = {Horn vs. Non-Horn SAT Decision in Large Language Models: Effects of Representation, Prompting and Test-Time Compute},
+  title = {Horn vs. Non-Horn {SAT} Decision in Large Language Models: Effects of Representation, Prompting and Test-Time Compute},
   author = {Mättas, Otto and Järv, Priit and Tammet, Tanel},
   pages = {1--35},
   abstract = {Large language models (LLMs) are increasingly deployed as components in neurosymbolic systems where symbolic correctness and test-time cost matter. We study Boolean satisfiability (SAT) decision as a controlled benchmark with objective ground truth and adjustable structure (Horn vs. Non-Horn) and hardness. We evaluate three experimental factors: (i) representation (Compact CNF vs. Natural Language CNF vs. If-then CNF), (ii) prompting policy (examples-only vs. algorithmic guidance such as forward chaining / DPLL), and (iii) test-time compute (provider-specific “thinking” controls). On our benchmark, some high-compute model settings (e.g., OpenAI gpt-5.2-pro (think=high)) reach 1.00 accuracy under Compact CNF, while the Non-Horn subset remains harder and costlier. Errors are often concentrated on unsatisfiable instances, and representation and algorithmic prompting can improve one portion of the benchmark while worsening another. We release datasets, prompts, and a reproducible evaluation pipeline (llmlog) to support further analyses.}
@@ -174,14 +174,14 @@
 }
 
 @InProceedings{wan26,
-  title = {Designing Neuro-Symbolic AI Systems: A Tutorial from Reasoning Workloads to Silicon},
+  title = {Designing Neuro-Symbolic {AI} Systems: A Tutorial from Reasoning Workloads to Silicon},
   author = {Wan, Zishen and Liu, Che-Kai and Yang, Hanchen and Qian, Jiayi and Krishna, Tushar and Raychowdhury, Arijit},
   pages = {1--42},
   abstract = {Neuro-symbolic systems pair neural perception and generation with symbolic and probabilistic reasoning, and they increasingly deliver the guarantees, data efficiency, and robustness that purely neural models lack. Yet the very components that make these systems trustworthy map poorly onto today’s GEMM-centric hardware. Across representative workloads, symbolic and probabilistic stages contribute a small share of the arithmetic but a large share of the latency. This tutorial is organized around one research question: given a neuro-symbolic workload, how should one decide whether to change the algorithm, the runtime, or the hardware, and how should one verify that the change preserves the reasoning behavior the task requires? We first introduce a common taxonomy of reasoning primitives and hardware concepts that bridges the reasoning and hardware communities, and then a map of the design space that relates how neural and reasoning components are coupled to a small set of computational motifs and their hardware signatures. We then present a workflow that diagnoses end-to-end bottlenecks, selects the layer at which to intervene, and evaluates efficiency and reasoning quality under the same quality gate. Three running examples, namely constrained generation (Ctrl-G), geometry theorem proving (AlphaGeometry), and abstract visual reasoning (NVSA), trace the workflow from workload characterization through compilation, reconfigurable architectures, FPGA mapping, and measured silicon. We close with agentic and energy-based reasoning workloads, distilled design principles, and open problems.}
 }
 
 @InProceedings{wang26,
-  title = {Gram-Space: Structure-Preserving Codebook Compression for Memory-Efficient Neuro-Symbolic AI},
+  title = {Gram-Space: Structure-Preserving Codebook Compression for Memory-Efficient Neuro-Symbolic {AI}},
   author = {Wang, Weilun and Li, Wantong},
   pages = {1--12},
   abstract = {Vector symbolic architectures (VSA) are widely used for reasoning in neuro-symbolic (NeSy) AI, yet high-dimensional codebooks often create severe memory bottlenecks that limit scalability and deployment. In this paper, we propose Gram-Space, a compression framework that applies Gram- Schmidt orthogonalization to represent codebook vectors in a compact orthonormal coordinate system. Gram-Space preserves the dot-product structure required by matrix-based VSA operators, which supports numerically equivalent execution of matrix similarity, probability vectorization, and attention score computations. We provide a correctness analysis showing that inner products are preserved under the orthonormal basis representation. Using modern GPU hardware, we benchmark the Gram-Space framework on standard neuro-symbolic reasoning datasets. Experimental evaluations across state-of-the-art VSA models show that Gram-Space reduces model-level GPU memory usage by up to 15.75× and improves inference latency by up to 3.62×. Profiling results further indicate that Gram-Space reduces allocation-heavy overhead in codebook-associated stages and improves hardware utilization for NeSy workloads.}
